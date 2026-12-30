@@ -1,0 +1,7 @@
+description = "Generate a layered architecture review using Archify + Graphify map output"
+prompt = """
+Review the repository architecture using the layered Mermaid graph and token-bounded digest.
+1. List top-level layers and module counts.
+2. Flag any circular or upward layer imports (e.g. storage -> api).
+3. Recommend up to 3 minimal, high-impact refactors with exact file paths.
+"""
